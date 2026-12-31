@@ -7,7 +7,7 @@ Nox Requiem is a small app studio, and this is the front door to its solar syste
 | [<img src="img/sol-light.webp" width="150" alt="Sol Light logo">](https://github.com/AuroraDizon/SolLight) | [<img src="img/mercury.webp" width="150" alt="Mercury logo">](https://github.com/AuroraDizon/Mercury) | [<img src="img/luna.webp" width="150" alt="Luna logo">](https://github.com/AuroraDizon/Luna) | [<img src="img/planet-x.webp" width="150" alt="Planet X logo">](https://github.com/AuroraDizon/planetx) |
 |:---:|:---:|:---:|:---:|
 | **[Sol Light](https://github.com/AuroraDizon/SolLight)** | **[Mercury](https://github.com/AuroraDizon/Mercury)** | **[Luna](https://github.com/AuroraDizon/Luna)** | **[Planet X](https://github.com/AuroraDizon/planetx)** |
-| Private group chat, films, music and books | SSH terminal and file system manager | Desktop clock with your news feeds | Game table for Dungeons & Dragons |
+| Private group chat, films, music and books | SSH terminal and file system manager | Desktop clock with your news feeds | Game table for tabletop RPGs |
 
 **New: [Terra Nova](https://github.com/AuroraDizon/TerraNova)**, a solar system on your PC where every planet opens an app, a game or a website.
 
@@ -27,5 +27,4 @@ It's a plain web page with nothing to build. `index.html` holds the words, `styl
 `site.js` the moving sky, the clock and the die, `belt.js` the asteroid belt, and `img/` the logos and pictures.
 
 The fonts in `fonts/` are under the SIL Open Font License (see `fonts/OFL.txt`).
-Planet X is not made or endorsed by Wizards of the Coast.
 Plutonia's pictures are based on a photo of Pluto by NASA/JHUAPL/SwRI. Mars is drawn from maps by NASA and the USGS.
