@@ -9,7 +9,9 @@ Nox Requiem is a small app studio, and this is the front door to its solar syste
 | **[Sol Light](https://github.com/AuroraDizon/SolLight)** | **[Mercury](https://github.com/AuroraDizon/Mercury)** | **[Luna](https://github.com/AuroraDizon/Luna)** | **[Planet X](https://github.com/AuroraDizon/planetx)** |
 | Private group chat, films, music and books | SSH terminal and file system manager | Desktop clock with your news feeds | Game table for tabletop RPGs |
 
-**New: [Terra Nova](https://github.com/AuroraDizon/TerraNova)**, a solar system on your PC where every planet opens an app, a game or a website.
+**[Solarium](https://github.com/Nox-Requiem/Solarium)**, a solar system on your PC where every planet opens an app, a game or a website.
+
+**New: [Terra Nova](https://github.com/Nox-Requiem/TerraNova)**, a to-do board under the stars, with a focus timer and statistics.
 
 **[Europa](https://github.com/Nox-Requiem/Europa)**, a music player shaped like Jupiter's icy moon, and a server for your own music.
 

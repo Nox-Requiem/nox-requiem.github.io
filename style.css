@@ -25,12 +25,13 @@ nav a:hover{color:var(--gold)}
 
 .hero{text-align:center;padding-block:clamp(12px,3vh,32px) 76px;overflow:clip}
 .hero p{margin:8px auto 0;color:var(--soft)}
+.hero>:not(#system){position:relative;z-index:12}
 .hero h1{position:relative;width:max-content;margin-inline:auto}
 .logo{position:absolute;right:calc(100% + 18px);top:50%;translate:0 -46%;width:80px;height:auto;border-radius:50%;box-shadow:0 0 24px 2px #aab6d638}
 .hero p span{display:inline-block}
 .brand img{width:34px;height:34px;margin-right:10px}
 .hero .studio{margin-top:4px;font:clamp(23px,2.6vw,29px)/1.2 Fell,Georgia,serif;color:var(--gold)}
-#system{position:relative;width:min(1200px,100%);height:clamp(460px,100vh - 180px,660px);margin:6px auto 0}
+#system{position:relative;width:min(1200px,100%);height:clamp(480px,100vh - 262px,700px);margin:30px auto 0}
 .orbit{position:absolute;left:50%;top:50%;translate:-50% -50%;border:1px solid #c9d0e045;border-radius:50%}
 .sun,.planet{position:absolute;left:50%;top:50%;text-decoration:none}
 .sun{width:clamp(78px,15vw,152px);translate:-50% -50%;border-radius:50%;z-index:5;box-shadow:0 0 50px 12px #d98a2c70}
@@ -42,6 +43,16 @@ nav a:hover{color:var(--gold)}
 .planet img{display:block;width:var(--s);height:var(--s);transition:scale .25s}
 .planet.symbol img{width:calc(var(--s)*.84);height:calc(var(--s)*1.6);margin-top:calc(var(--s)*-.23)}
 .planet.symbol .tip{bottom:calc(100% + 26px)}
+/* Solarium is the cloudy fire round the whole system. Only the fire itself can be clicked */
+.halo{position:absolute;inset:0;z-index:1;pointer-events:none;text-decoration:none}
+.halo :is(img,canvas){position:absolute;left:50%;top:50%;max-width:none;translate:-50% -50%;opacity:.6;transition:filter .3s,opacity .3s}
+.halo svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.halo ellipse{fill:none;stroke:transparent;pointer-events:stroke}
+.halo b{position:absolute;left:50%;top:calc(50% + var(--low));translate:-50% -50%;font:22px/1.2 Fell,Georgia,serif;text-shadow:0 0 8px #02040c,0 0 8px #02040c,0 0 3px #02040c}
+.halo .tip{bottom:calc(50% - var(--low) + 24px)}
+.halo:focus-visible{z-index:11;outline:0}.halo:focus-visible b{outline:3px solid var(--gold);outline-offset:4px;border-radius:8px}
+.halo:focus-visible :is(img,canvas){filter:brightness(1.2);opacity:.88}
+@media(hover:hover){.halo:hover{z-index:9}.halo:hover :is(img,canvas){filter:brightness(1.2);opacity:.88}}
 .planet.x img{width:calc(var(--s)*1.36);height:auto}
 .planet b{font:20px/1.2 Fell,Georgia,serif;text-shadow:0 0 6px var(--night),0 0 2px var(--night)}
 .planet.moon{width:60px;margin-left:-30px;z-index:7}
@@ -66,7 +77,8 @@ nav a:hover{color:var(--gold)}
 .sol{background:#321a06eb}
 .mercury{--accent:#e6c7a2;background:#241f22e6}
 .jup{--accent:#f2bf94;background:#2b1812e6}
-.terra{--accent:#9cc4ff;background:#071a33e6}
+.solarium{--accent:#9cc4ff;background:#071533e6}
+.nova{--accent:#c9b3f5;background:#0e0b1ae8}
 .luna{--accent:#c3d2f2;background:#0e1730e6}
 .venus{--accent:#cba6ff;background:#1c1030e8}
 .mars{--accent:#f0b3b0;background:#1f0c12e6}
@@ -87,14 +99,16 @@ nav a:hover{color:var(--gold)}
 .shots img{display:block;width:100%;height:auto;border:1px solid #dc9f5266;border-radius:14px;box-shadow:0 16px 40px #0008}
 .app>.three{grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;margin-top:clamp(40px,6vw,72px);gap:32px 48px}
 .three p{margin-top:8px}
-.sol .shots,.mercury .shots,.jup .shots,.terra .shots,.luna .shots,.venus .shots,.mars .shots,.pallas .shots,.europa .shots,.neptune .shots,.tempest .shots,.pluto .shots,.px .shots{grid-template-columns:repeat(2,minmax(0,1fr))}
+.sol .shots,.nova .shots,.mercury .shots,.jup .shots,.solarium .shots,.luna .shots,.venus .shots,.mars .shots,.pallas .shots,.europa .shots,.neptune .shots,.tempest .shots,.pluto .shots,.px .shots{grid-template-columns:repeat(2,minmax(0,1fr))}
 .mercury .shots figure:not(.full) img{aspect-ratio:16/9;object-fit:cover}
 .mercury .shots img{border-color:#e6c7a255}
 .jup .shots img{border-color:#f2bf9455}
-.terra .shots img{border-color:#9cc4ff50}
+.solarium .shots img{border-color:#9cc4ff50}
 .luna .shots img{border-color:#c3d2f255}
+.nova .shots img{border-color:#c9b3f550}
+.nova .shots figure:not(.full) img{aspect-ratio:1.6;object-fit:cover;object-position:top}
 .luna .shots figure{align-content:start}
-.jup h3,.terra h3,.luna h3,.venus h3,.mars h3,.pallas h3,.europa h3,.pluto h3,.px h3{color:var(--accent)}
+.jup h3,.solarium h3,.luna h3,.nova h3,.venus h3,.mars h3,.pallas h3,.europa h3,.pluto h3,.px h3{color:var(--accent)}
 .app>.sky{display:block;margin-top:clamp(48px,7vw,84px);text-align:center}
 .sky h3{font-size:clamp(30px,4vw,42px)}
 .sky p{max-width:60ch;margin:12px auto 0}

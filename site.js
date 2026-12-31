@@ -16,8 +16,8 @@ const $ = s => document.querySelector(s);
   function measure(){
     W = box.clientWidth; H = box.clientHeight;
     const wide = W > 700;
-    const rx = wide ? [.146, .186, .225, .264, .31, .353, .386, .418, .45].map(f => f * W) : [.216, .243, .269, .295, .323, .345, .364, .382, .4].map(f => f * W);
-    const ry = wide ? [.238, .264, .289, .314, .342, .369, .392, .415, .438].map(f => f * H) : [.226, .254, .281, .308, .339, .367, .39, .413, .436].map(f => f * H);
+    const rx = wide ? [.146, .186, .225, .264, .31, .353, .386, .418, .45].map(f => f * W * .915) : [.216, .243, .269, .295, .323, .345, .364, .382, .4].map(f => f * W * .94);
+    const ry = wide ? [.238, .264, .289, .314, .342, .369, .392, .415, .438].map(f => f * H * .885) : [.226, .254, .281, .308, .339, .367, .39, .413, .436].map(f => f * H * .90);
     const px = wide ? [46, 58, 60, 60, 46, 82, 70, 44, 46] : [31, 34, 36, 37, 30, 44, 40, 29, 31];
     size = planets.map((_, i) => ({rx: rx[i], ry: ry[i], px: px[i]}));
     orbits.forEach((o, i) => { o.style.width = rx[i] * 2 + "px"; o.style.height = ry[i] * 2 + "px"; });
@@ -28,8 +28,16 @@ const $ = s => document.querySelector(s);
       m.path.style.width = m.rx * 2 + "px"; m.path.style.height = near.ry * 2 + "px";
       m.el.style.setProperty("--s", near.px + "px");
     }
+    burn(wide);
     fitBelt();
     place();
+  }
+  /* Solarium's fire: a picture of a circle, .74 as wide as the picture, stretched round all the orbits. */
+  function burn(wide){
+    const el = $(".halo"), rx = W * (wide ? .478 : .455), ry = H * .468, hit = el.querySelector("ellipse");
+    Object.assign(el.querySelector("img").style, {width: rx * 2 / .74 + "px", height: ry * 2 / .74 + "px"});
+    for (const [k, v] of Object.entries({cx: W / 2, cy: H / 2, rx, ry, "stroke-width": wide ? 44 : 32})) hit.setAttribute(k, v);
+    el.style.setProperty("--low", ry + "px");
   }
   function put(p, x, top){
     // keep the description box inside the window when its planet is near the edge
@@ -69,6 +77,7 @@ const $ = s => document.querySelector(s);
   }
   new ResizeObserver(measure).observe(box);
   measure();
+  moveFire($(".halo img")); // fire.js
   if (!still) requestAnimationFrame(move);
 }
 
