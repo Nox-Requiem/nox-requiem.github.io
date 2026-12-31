@@ -11,7 +11,7 @@ Nox Requiem is a small app studio, and this is the front door to its solar syste
 
 **New: [Terra Nova](https://github.com/AuroraDizon/TerraNova)**, a solar system on your PC where every planet opens an app, a game or a website.
 
-**[Europa](https://github.com/AuroraDizon/Europa)**, a music player shaped like Jupiter's icy moon, and a server for your own music.
+**[Europa](https://github.com/Nox-Requiem/Europa)**, a music player shaped like Jupiter's icy moon, and a server for your own music.
 
 **New: [Pallas](https://github.com/AuroraDizon/Pallas)**, a cratered asteroid that writes down what you say, all on your own PC.
 
