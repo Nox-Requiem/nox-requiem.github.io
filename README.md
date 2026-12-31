@@ -17,7 +17,7 @@ Nox Requiem is a small app studio, and this is the front door to its solar syste
 
 **New: [Pallas](https://github.com/AuroraDizon/Pallas)**, a cratered asteroid that writes down what you say, all on your own PC.
 
-**New: [Neptune](https://github.com/AuroraDizon/Neptune)**, a calm place to write a novel, and **[Tempest](https://github.com/AuroraDizon/Tempest)**, a PDF notebook for your pen.
+**New: [Neptunia](https://github.com/AuroraDizon/Neptune)**, a calm place to write a novel, and **[Tempest](https://github.com/AuroraDizon/Tempest)**, a PDF notebook for your pen.
 
 **New: [Plutonia](https://github.com/AuroraDizon/Plutonia)**, a home for series bibles: your characters, places and everything they carry.
 
