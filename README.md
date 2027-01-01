@@ -19,7 +19,7 @@ Nox Requiem is a small app studio, and this is the front door to its solar syste
 
 **New: [Neptunia](https://github.com/AuroraDizon/Neptune)**, a calm place to write a novel, and **[Tempest](https://github.com/AuroraDizon/Tempest)**, a PDF notebook for your pen.
 
-**New: [Plutonia](https://github.com/AuroraDizon/Plutonia)**, a home for series bibles: your characters, places and everything they carry.
+**New: [Plutonia Archive](https://github.com/AuroraDizon/Plutonia)**, a home for series bibles: your characters, places and everything they carry.
 
 **New: [Mars](https://github.com/AuroraDizon/Mars)**, a map maker for lands, seas and stars.
 
@@ -29,4 +29,4 @@ It's a plain web page with nothing to build. `index.html` holds the words, `styl
 `site.js` the moving sky, the clock and the die, `belt.js` the asteroid belt, and `img/` the logos and pictures.
 
 The fonts in `fonts/` are under the SIL Open Font License (see `fonts/OFL.txt`).
-Plutonia's pictures are based on a photo of Pluto by NASA/JHUAPL/SwRI. Mars is drawn from maps by NASA and the USGS.
+Plutonia Archive's pictures are based on a photo of Pluto by NASA/JHUAPL/SwRI. Mars is drawn from maps by NASA and the USGS.
