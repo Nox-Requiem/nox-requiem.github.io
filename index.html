@@ -7,7 +7,7 @@
 <meta name="description" content="Nox Requiem is a small app studio. Its apps: Sol Light, a private group chat you run yourself, Mercury, a starry SSH terminal and file manager, Venus, which reads any text aloud, Jupitoria, for tidying and converting your files, Solarium, a launcher shaped like a solar system, Terra Nova, a to-do board with a focus timer, Luna, a starry desktop clock, Mars, a map maker, Planet X, a game table for tabletop RPGs, Pallas, which turns your voice into text, Europa, a music player and server, Neptunia, for writing novels, Tempest, a PDF notebook for your pen, and Plutonia Archive, a home for series bibles.">
 <meta name="theme-color" content="#04050b">
 <link rel="icon" href="img/favicon.png?v=2">
-<link rel="stylesheet" href="style.css?v=28">
+<link rel="stylesheet" href="style.css?v=29">
 </head>
 <body>
 <canvas id="sky" aria-hidden="true"></canvas>
@@ -15,7 +15,7 @@
 <header>
   <a class="brand" href="#top"><img src="img/nox-mark.webp" width="64" height="64" alt="">Nox Requiem</a>
   <nav aria-label="Apps">
-    <a href="#sol-light">Sol Light</a><a href="#mercury">Mercury</a><a href="#venus">Venus</a><a href="#jupitoria">Jupitoria</a><a href="#solarium">Solarium</a><a href="#terra-nova">Terra Nova</a><a href="#luna">Luna</a><a href="#mars">Mars</a><a href="#pallas">Pallas</a><a href="#europa">Europa</a><a href="#neptune">Neptunia</a><a href="#tempest">Tempest</a><a href="#plutonia">Plutonia Archive</a><a href="#planet-x">Planet X</a>
+    <a href="#sol-light">Sol Light</a><a href="#mercury">Mercury</a><a href="#venus">Venus</a><a href="#jupitoria">Jupitoria</a><a href="#solarium">Solarium</a><a href="#terra-nova">Terra Nova</a><a href="#luna">Luna</a><a href="#mars">Mars</a><a href="#pallas">Pallas</a><a href="#europa">Europa</a><a href="#saturna">Saturna</a><a href="#neptune">Neptunia</a><a href="#tempest">Tempest</a><a href="#plutonia">Plutonia Archive</a><a href="#planet-x">Planet X</a>
   </nav>
 </header>
 
@@ -26,7 +26,7 @@
     <p><span>Our apps are a solar system.</span> <span>Choose the sun, a planet or the fire to see what it does.</span> <span>Coming to the Play Store.</span></p>
     <div id="system">
       <canvas id="belt" aria-hidden="true"></canvas>
-      <i class="orbit"></i><i class="orbit"></i><i class="orbit"></i><i class="orbit"></i><i class="orbit"></i><i class="orbit"></i><i class="orbit"></i><i class="orbit"></i><i class="orbit"></i><i class="orbit moon"></i><i class="orbit moon"></i><i class="orbit moon"></i>
+      <i class="orbit"></i><i class="orbit"></i><i class="orbit"></i><i class="orbit"></i><i class="orbit"></i><i class="orbit"></i><i class="orbit"></i><i class="orbit"></i><i class="orbit"></i><i class="orbit"></i><i class="orbit moon"></i><i class="orbit moon"></i><i class="orbit moon"></i>
       <a class="halo" href="#solarium"><img src="img/solarium-fire.webp" width="1536" height="1536" alt=""><svg aria-hidden="true"><ellipse/></svg><b>Solarium</b><span class="tip">Launcher for your apps, games and websites</span></a>
       <a class="sun" href="#sol-light"><img src="img/sol-light.webp" width="880" height="880" alt="Sol Light"><span class="tip">Private group chat, films, music and books</span></a>
       <a class="planet symbol" href="#mercury"><img src="img/mercury-planet.webp" width="210" height="400" alt=""><b>Mercury</b><span class="tip">SSH terminal and file system manager</span></a>
@@ -35,6 +35,7 @@
       <a class="planet" href="#mars"><img src="img/mars-icon.webp" width="300" height="300" alt=""><b>Mars</b><span class="tip">Map maker for lands, seas and stars</span></a>
       <a class="planet" href="#pallas"><img src="img/pallas-planet.webp?v=2" width="384" height="384" alt=""><b>Pallas</b><span class="tip">Turns your voice into text, all on your own PC</span></a>
       <a class="planet" href="#jupitoria"><img src="img/jupitoria-planet.webp?v=2" width="280" height="280" alt=""><b>Jupitoria</b><span class="tip">Converts, renames and tidies your files</span></a>
+      <a class="planet ringed" href="#saturna"><img src="img/saturna-planet.webp" width="520" height="266" alt=""><b>Saturna</b><span class="tip">Coming soon: a home for all your pictures</span></a>
       <a class="planet" href="#neptune"><img src="img/neptune-planet.webp?v=2" width="260" height="260" alt=""><b>Neptunia</b><span class="tip">Write your novel with a planet outside the window</span></a>
       <a class="planet" href="#plutonia"><img src="img/plutonia-planet-violet.webp" width="300" height="300" alt=""><b>Plutonia Archive</b><span class="tip">Series bible for the worlds you write</span></a>
       <a class="planet x" href="#planet-x"><img src="img/planet-x-planet.webp" width="300" height="234" alt=""><b>Planet X</b><span class="tip">Game table for tabletop RPGs</span></a>
@@ -50,7 +51,7 @@
       <p class="lead">Nox Requiem is a small app studio that makes calm, starry apps for writing, playing, listening and getting things done.</p>
     </div>
     <div class="wrap three">
-      <div><h3>One solar system</h3><p>Fourteen apps so far, each named after something in the sky. Sol Light is the sun, the planets travel round it, and Solarium is the fire around them all.</p></div>
+      <div><h3>One solar system</h3><p>Fourteen apps so far, each named after something in the sky, and Saturna is on its way. Sol Light is the sun, the planets travel round it, and Solarium is the fire around them all.</p></div>
       <div><h3>Yours to keep</h3><p>Your chats, books, maps and notes stay on your own computers and devices.</p></div>
       <div><h3>Free and open</h3><p>Every app is free to download, and you can read its code on GitHub. If you like what we make, you can buy Aurora a coffee.</p></div>
     </div>
@@ -366,6 +367,20 @@
     <p class="wrap links"><a href="https://github.com/Nox-Requiem/Europa#readme">Guide</a><a href="https://discord.gg/v7X4qz9tAx">Join the Discord</a><a href="https://github.com/Nox-Requiem/Europa/issues">Report a problem</a></p>
   </section>
 
+  <section class="app saturn" id="saturna">
+    <div class="wrap">
+      <div class="text">
+        <h2>Saturna</h2>
+        <p class="lead">A home for all your pictures, on your own computer.</p>
+        <p class="soon">Coming soon</p>
+        <p>Named after Saturn, the planet with the golden rings. Your phone backs up its new pictures and videos by itself to a computer at home, and they wait there in one long timeline, sorted into albums of your own. They stay on your own drives, as ordinary files.</p>
+        <p class="fine">For Windows, Linux and Android. We&#39;re still building it, so there&#39;s nothing to download yet.</p>
+      </div>
+      <img class="big" src="img/saturna.webp" width="880" height="880" loading="lazy" alt="The Saturna logo: Saturn with its wide bright rings, in a polished gold ring">
+    </div>
+    <p class="wrap links"><a href="https://discord.gg/v7X4qz9tAx">Hear about it on the Discord</a></p>
+  </section>
+
   <section class="app neptune" id="neptune">
     <div class="wrap">
       <div class="text">
@@ -505,6 +520,6 @@
 </footer>
 <script src="fire.js?v=3"></script>
 <script src="belt.js?v=14"></script>
-<script src="site.js?v=24"></script>
+<script src="site.js?v=25"></script>
 </body>
 </html>

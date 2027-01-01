@@ -20,7 +20,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offse
 header{position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:0 20px;background:#04050b}
 header a{text-decoration:none;display:inline-flex;align-items:center;min-height:52px}
 .brand{white-space:nowrap;font:27px Fell,Georgia,serif}
-nav{display:flex;gap:24px;white-space:nowrap}
+nav{display:flex;gap:clamp(12px,.9vw,24px);white-space:nowrap;min-width:0;overflow-x:auto;scrollbar-width:none}nav a,.brand{flex:none}
 nav a:hover{color:var(--gold)}
 
 .hero{text-align:center;padding-block:clamp(12px,3vh,32px) 76px;overflow:clip}
@@ -54,6 +54,7 @@ nav a:hover{color:var(--gold)}
 .halo:focus-visible :is(img,canvas){filter:brightness(1.2);opacity:.88}
 @media(hover:hover){.halo:hover{z-index:9}.halo:hover :is(img,canvas){filter:brightness(1.2);opacity:.88}}
 .planet.x img{width:calc(var(--s)*1.36);height:auto}
+.planet.ringed img{width:calc(var(--s)*1.7);height:auto}
 .planet b{font:20px/1.2 Fell,Georgia,serif;text-shadow:0 0 6px var(--night),0 0 2px var(--night)}
 .planet.moon{width:60px;margin-left:-30px;z-index:7}
 .planet.moon b{font-size:17px}
@@ -86,6 +87,7 @@ nav a:hover{color:var(--gold)}
 .europa{--accent:#a9d8ff;background:#1b1347e6}
 .neptune{--accent:#a6d6ff;background:#071a3ce6}
 .tempest{--accent:#ecd293;background:#0d0b09ee}
+.saturn{--accent:#ecd08a;background:#1b1508ea}.saturn .soon{border-color:#ecd08a90;background:#ecd08a1c;color:#f7e9c4}
 .pluto{--accent:#e2b872;background:#1d1108ea}
 .px{--accent:#ff9d92;background:#33070fe6}
 .big{width:min(100%,440px);height:auto;justify-self:center}

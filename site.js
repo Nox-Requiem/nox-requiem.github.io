@@ -5,20 +5,20 @@ const $ = s => document.querySelector(s);
    with the old file for a while. */
 
 /* The solar system. Sizes are half the width and height of each orbit. The planets share one
-   speed and stay a ninth of a turn apart, so they never bump into each other. Luna goes round Terra Nova,
+   speed, and where they start was worked out so that they hardly ever come near each other. Luna goes round Terra Nova,
    Europa round Jupitoria, and Tempest round Neptune (data-round in index.html). */
 {
   const box = $("#system"), orbits = [...document.querySelectorAll(".orbit:not(.moon)")], planets = [...document.querySelectorAll(".planet:not(.moon)")];
   const paths = [...document.querySelectorAll(".orbit.moon")];
   const moons = [...document.querySelectorAll(".planet.moon")].map((el, i) => ({el, path: paths[i], home: planets.findIndex(p => p.getAttribute("href") === el.dataset.round)}));
-  const start = [2.785, 5.578, 2.087, 4.879, 1.389, 4.181, 0.691, 3.483, 6.276];
+  const start = [3.329, 5.065, 1.985, 5.651, 2.792, 0.524, 6.154, 4.418, 3.769, 1.19];
   let W, H, size, near, turn = 0, last = 0, held = false;
   function measure(){
     W = box.clientWidth; H = box.clientHeight;
     const wide = W > 700;
-    const rx = wide ? [.146, .186, .225, .264, .31, .353, .386, .418, .45].map(f => f * W * .915) : [.216, .243, .269, .295, .323, .345, .364, .382, .4].map(f => f * W * .94);
-    const ry = wide ? [.238, .264, .289, .314, .342, .369, .392, .415, .438].map(f => f * H * .885) : [.226, .254, .281, .308, .339, .367, .39, .413, .436].map(f => f * H * .90);
-    const px = wide ? [46, 58, 60, 60, 46, 82, 70, 44, 46] : [31, 34, 36, 37, 30, 44, 40, 29, 31];
+    const rx = wide ? [.14, .176, .211, .246, .29, .332, .364, .394, .423, .45].map(f => f * W * .915) : [.21, .235, .26, .284, .31, .333, .351, .368, .384, .4].map(f => f * W * .94);
+    const ry = wide ? [.23, .254, .278, .301, .328, .356, .378, .399, .419, .438].map(f => f * H * .885) : [.22, .246, .271, .296, .325, .353, .375, .396, .416, .436].map(f => f * H * .90);
+    const px = wide ? [46, 58, 60, 60, 46, 80, 50, 68, 44, 46] : [31, 34, 36, 37, 30, 43, 32, 39, 29, 31];
     size = planets.map((_, i) => ({rx: rx[i], ry: ry[i], px: px[i]}));
     orbits.forEach((o, i) => { o.style.width = rx[i] * 2 + "px"; o.style.height = ry[i] * 2 + "px"; });
     planets.forEach((p, i) => p.style.setProperty("--s", px[i] + "px"));

@@ -21,6 +21,8 @@ Nox Requiem is a small app studio, and this is the front door to its solar syste
 
 **New: [Plutonia Archive](https://github.com/AuroraDizon/Plutonia)**, a home for series bibles: your characters, places and everything they carry.
 
+**Coming soon: Saturna**, a home for all your pictures, on your own computer.
+
 **New: [Mars](https://github.com/AuroraDizon/Mars)**, a map maker for lands, seas and stars.
 
 ## About this page's files
