@@ -31,7 +31,7 @@ nav a:hover{color:var(--gold)}
 .hero p span{display:inline-block}
 .brand img{width:34px;height:34px;margin-right:10px}
 .hero .studio{margin-top:4px;font:clamp(23px,2.6vw,29px)/1.2 Fell,Georgia,serif;color:var(--gold)}
-#system{position:relative;width:min(1200px,100%);height:clamp(600px,100vh - 258px,780px);margin:24px auto 0}
+#system{position:relative;width:min(1200px,100%);height:clamp(600px,100vh - 258px,780px);margin:24px auto 34px}
 .orbit{position:absolute;left:50%;top:50%;translate:-50% -50%;border:1px solid #c9d0e045;border-radius:50%}
 .sun,.planet{position:absolute;left:50%;top:50%;text-decoration:none}
 .sun{width:clamp(78px,15vw,152px);translate:-50% -50%;border-radius:50%;z-index:5;box-shadow:0 0 50px 12px #d98a2c70}
@@ -48,7 +48,7 @@ nav a:hover{color:var(--gold)}
 .halo :is(img,canvas){position:absolute;left:50%;top:50%;max-width:none;translate:-50% -50%;opacity:.6;transition:filter .3s,opacity .3s}
 .halo svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
 .halo ellipse{fill:none;stroke:transparent;pointer-events:stroke}
-.halo b{position:absolute;left:50%;top:calc(50% + var(--low) + 10px);translate:-50% -50%;font:22px/1.2 Fell,Georgia,serif;text-shadow:0 0 8px #02040c,0 0 8px #02040c,0 0 3px #02040c}
+.halo b{position:absolute;left:50%;top:calc(50% + var(--low) + 31px);translate:-50% -50%;font:22px/1.2 Fell,Georgia,serif;text-shadow:0 0 8px #02040c,0 0 8px #02040c,0 0 3px #02040c}
 .halo .tip{bottom:calc(50% - var(--low) + 24px)}
 .halo:focus-visible{z-index:11;outline:0}.halo:focus-visible b{outline:3px solid var(--gold);outline-offset:4px;border-radius:8px}
 .halo:focus-visible :is(img,canvas){filter:brightness(1.2);opacity:.88}
