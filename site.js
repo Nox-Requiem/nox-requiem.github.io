@@ -18,7 +18,7 @@ const $ = s => document.querySelector(s);
     const wide = W > 700;
     const rx = wide ? [.155, .19, .223, .256, .297, .336, .367, .396, .424, .45].map(f => f * W * .915) : [.225, .248, .27, .292, .315, .336, .353, .369, .385, .4].map(f => f * W * .94);
     const ry = wide ? [.27, .289, .308, .327, .347, .368, .386, .404, .421, .438].map(f => f * H * .885) : [.25, .272, .293, .314, .337, .36, .379, .398, .417, .436].map(f => f * H * .90);
-    const px = wide ? [46, 58, 60, 60, 46, 80, 50, 68, 44, 46] : [31, 34, 36, 37, 30, 43, 32, 39, 29, 31];
+    const px = wide ? [46, 58, 66, 60, 46, 80, 50, 68, 50, 46] : [31, 34, 39, 37, 30, 43, 32, 39, 32, 31];
     size = planets.map((_, i) => ({rx: rx[i], ry: ry[i], px: px[i]}));
     orbits.forEach((o, i) => { o.style.width = rx[i] * 2 + "px"; o.style.height = ry[i] * 2 + "px"; });
     planets.forEach((p, i) => p.style.setProperty("--s", px[i] + "px"));
