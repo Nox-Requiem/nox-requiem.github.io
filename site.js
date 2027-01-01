@@ -11,18 +11,18 @@ const $ = s => document.querySelector(s);
   const box = $("#system"), orbits = [...document.querySelectorAll(".orbit:not(.moon)")], planets = [...document.querySelectorAll(".planet:not(.moon)")];
   const paths = [...document.querySelectorAll(".orbit.moon")];
   const moons = [...document.querySelectorAll(".planet.moon")].map((el, i) => ({el, path: paths[i], home: planets.findIndex(p => p.getAttribute("href") === el.dataset.round)}));
-  const start = [3.329, 5.065, 1.985, 5.651, 2.792, 0.524, 6.154, 4.418, 3.769, 1.19];
+  const start = [5.716, 3.077, 4.32, 1.684, 5.083, 0.462, 3.578, 2.367, 1.191, 6.069];
   let W, H, size, near, turn = 0, last = 0, held = false;
   function measure(){
     W = box.clientWidth; H = box.clientHeight;
     const wide = W > 700;
-    const rx = wide ? [.14, .176, .211, .246, .29, .332, .364, .394, .423, .45].map(f => f * W * .915) : [.21, .235, .26, .284, .31, .333, .351, .368, .384, .4].map(f => f * W * .94);
-    const ry = wide ? [.23, .254, .278, .301, .328, .356, .378, .399, .419, .438].map(f => f * H * .885) : [.22, .246, .271, .296, .325, .353, .375, .396, .416, .436].map(f => f * H * .90);
+    const rx = wide ? [.155, .19, .223, .256, .297, .336, .367, .396, .424, .45].map(f => f * W * .915) : [.225, .248, .27, .292, .315, .336, .353, .369, .385, .4].map(f => f * W * .94);
+    const ry = wide ? [.27, .289, .308, .327, .347, .368, .386, .404, .421, .438].map(f => f * H * .885) : [.25, .272, .293, .314, .337, .36, .379, .398, .417, .436].map(f => f * H * .90);
     const px = wide ? [46, 58, 60, 60, 46, 80, 50, 68, 44, 46] : [31, 34, 36, 37, 30, 43, 32, 39, 29, 31];
     size = planets.map((_, i) => ({rx: rx[i], ry: ry[i], px: px[i]}));
     orbits.forEach((o, i) => { o.style.width = rx[i] * 2 + "px"; o.style.height = ry[i] * 2 + "px"; });
     planets.forEach((p, i) => p.style.setProperty("--s", px[i] + "px"));
-    near = wide ? {rx: 92, ry: 78, px: 34, down: 14} : {rx: 64, ry: 58, px: 24, down: 13};
+    near = wide ? {rx: 92, ry: 78, px: 34, down: 25} : {rx: 64, ry: 58, px: 24, down: 21};
     for (const m of moons) {
       m.rx = Math.min(near.rx, W / 2 - size[m.home].rx - near.px / 2 - 2); // it stays on the screen
       m.path.style.width = m.rx * 2 + "px"; m.path.style.height = near.ry * 2 + "px";
