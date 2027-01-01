@@ -81,7 +81,7 @@ nav a:hover{color:var(--gold)}
 .mercury{--accent:#e6c7a2;background:#241f22e6}
 .jup{--accent:#f2bf94;background:#2b1812e6}
 .solarium{--accent:#9cc4ff;background:#071533e6}
-.nova{--accent:#c9b3f5;background:#0e0b1ae8}
+.nova{--accent:#d9bd85;background:#080e1ae8}
 .luna{--accent:#c3d2f2;background:#0e1730e6}
 .venus{--accent:#cba6ff;background:#1c1030e8}
 .mars{--accent:#f0b3b0;background:#1f0c12e6}
@@ -109,7 +109,7 @@ nav a:hover{color:var(--gold)}
 .jup .shots img{border-color:#f2bf9455}
 .solarium .shots img{border-color:#9cc4ff50}
 .luna .shots img{border-color:#c3d2f255}
-.nova .shots img{border-color:#c9b3f550}
+.nova .shots img{border-color:#d9bd8550}
 .nova .shots figure:not(.full) img{aspect-ratio:1.6;object-fit:cover;object-position:top}
 .luna .shots figure{align-content:start}
 .jup h3,.solarium h3,.luna h3,.nova h3,.venus h3,.mars h3,.pallas h3,.europa h3,.pluto h3,.px h3{color:var(--accent)}
