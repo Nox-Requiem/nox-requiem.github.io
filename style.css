@@ -31,7 +31,7 @@ nav a:hover{color:var(--gold)}
 .hero p span{display:inline-block}
 .brand img{width:34px;height:34px;margin-right:10px}
 .hero .studio{margin-top:4px;font:clamp(23px,2.6vw,29px)/1.2 Fell,Georgia,serif;color:var(--gold)}
-#system{position:relative;width:min(1200px,100%);height:clamp(600px,100vh - 258px,780px);margin:24px auto 34px}
+#system{position:relative;width:min(1200px,100%);height:clamp(600px,100vh - 172px,780px);margin:24px auto 34px}
 .orbit{position:absolute;left:50%;top:50%;translate:-50% -50%;border:1px solid #c9d0e045;border-radius:50%}
 .sun,.planet{position:absolute;left:50%;top:50%;text-decoration:none}
 .sun{width:clamp(78px,15vw,152px);translate:-50% -50%;border-radius:50%;z-index:5;box-shadow:0 0 50px 12px #d98a2c70}
